@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" role="img" aria-labelledby="title desc">
+  <title id="title">Noodles</title>
+  <desc id="desc">Illustration of stir-fried noodles in a bowl with vegetables.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff7d8"/>
+      <stop offset="1" stop-color="#ffe1a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)"/>
+  <ellipse cx="250" cy="318" rx="150" ry="23" fill="#bd7930" opacity=".2"/>
+  <path d="M111 205h278l-38 121H149z" fill="#336d68"/>
+  <path d="M100 201c0-22 300-22 300 0s-300 22-300 0z" fill="#4e9a90"/>
+  <g fill="none" stroke="#f4b942" stroke-width="10" stroke-linecap="round">
+    <path d="M154 188c34-34 61 34 94 0s62 34 96-1"/>
+    <path d="M151 216c37-33 65 31 103-2s63 31 101-3"/>
+    <path d="M171 168c28-27 50 25 78 0s52 26 80 1"/>
+  </g>
+  <g fill="#5db95b">
+    <circle cx="191" cy="194" r="11"/>
+    <circle cx="299" cy="213" r="10"/>
+    <circle cx="335" cy="184" r="9"/>
+  </g>
+  <g fill="#ef5c3c">
+    <rect x="217" y="177" width="28" height="12" rx="6"/>
+    <rect x="262" y="205" width="26" height="12" rx="6"/>
+  </g>
+  <rect x="300" y="61" width="12" height="164" rx="6" fill="#7a4428" transform="rotate(24 306 143)"/>
+  <rect x="330" y="60" width="12" height="164" rx="6" fill="#8d5130" transform="rotate(24 336 142)"/>
+</svg>

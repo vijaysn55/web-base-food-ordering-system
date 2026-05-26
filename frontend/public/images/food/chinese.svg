@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" role="img" aria-labelledby="title desc">
+  <title id="title">Fried rice</title>
+  <desc id="desc">Illustration of fried rice in a bowl with vegetables and chopsticks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff0e8"/>
+      <stop offset="1" stop-color="#ffd8cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)"/>
+  <ellipse cx="250" cy="318" rx="150" ry="22" fill="#bd4a35" opacity=".2"/>
+  <path d="M118 189h264l-34 131H152z" fill="#e8473a"/>
+  <path d="M108 186c0-22 284-22 284 0s-284 22-284 0z" fill="#ff6f4f"/>
+  <ellipse cx="250" cy="181" rx="118" ry="36" fill="#ffe2a6"/>
+  <g fill="#f7c86a">
+    <circle cx="187" cy="176" r="17"/>
+    <circle cx="237" cy="160" r="18"/>
+    <circle cx="293" cy="178" r="17"/>
+    <circle cx="264" cy="197" r="16"/>
+  </g>
+  <g fill="#55a84d">
+    <circle cx="214" cy="191" r="9"/>
+    <circle cx="313" cy="160" r="8"/>
+    <circle cx="162" cy="189" r="7"/>
+  </g>
+  <g fill="#f26739">
+    <rect x="219" y="169" width="22" height="10" rx="5"/>
+    <rect x="279" y="191" width="24" height="10" rx="5"/>
+  </g>
+  <rect x="326" y="62" width="14" height="176" rx="7" fill="#6b3b23" transform="rotate(29 333 150)"/>
+  <rect x="356" y="62" width="14" height="176" rx="7" fill="#7d4729" transform="rotate(29 363 150)"/>
+</svg>
